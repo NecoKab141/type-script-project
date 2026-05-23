@@ -1,0 +1,93 @@
+.timeCalculator {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e0e0;
+}
+
+.timeCalculatorContainer {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.timeCalculatorTitle {
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.timeCalculatorContent {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.timeCalculatorInputGroup {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.timeCalculatorInput {
+    background-color: #f5f5f5;
+    color: #333;
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    flex: 1;
+    outline: none;
+
+    &:focus {
+        border-color: #33b5e5;
+    }
+}
+
+.timeCalculatorAdd {
+    background-color: #00c851;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+
+    &:hover {
+        opacity: 0.8;
+        transform: scale(1.02);
+    }
+}
+
+.timeCalculatorReset {
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.timeCalculatorTime {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.timeCalculatorDisplay {
+    font-size: 28px;
+    font-weight: bold;
+    color: #33b5e5;
+    margin-top: 10px;
+}

@@ -1,0 +1,165 @@
+.chooseScientist {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e0e0;
+}
+
+.chooseScientistContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.chooseScientistLine {
+    width: 100%;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin-bottom: 25px;
+}
+
+.chooseScientistHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.chooseScientistTitle {
+    font-size: 24px;
+    color: #333;
+    margin: 0;
+}
+
+.activeFilter {
+    background-color: #33b5e5;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.chooseScientistReset {
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.scientistsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.scientistCard {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        border-color: #33b5e5;
+    }
+}
+
+.scientistName {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.scientistDates {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.scientistAge {
+    font-size: 12px;
+    color: #33b5e5;
+    font-weight: bold;
+}
+
+.noScientists {
+    text-align: center;
+    padding: 30px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    color: #ff4444;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.chooseScientistContent {
+    margin-top: 20px;
+}
+
+.chooseScientistList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.chooseScientistButton {
+    background-color: #f5f5f5;
+    color: #333;
+    border: 1px solid #ddd;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: left;
+    width: 100%;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background-color: #33b5e5;
+        color: white;
+        border-color: #33b5e5;
+        transform: translateX(5px);
+    }
+}
+
+@media (max-width: 992px) {
+    .scientistsGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .scientistsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .chooseScientistHeader {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .scientistsGrid {
+        grid-template-columns: 1fr;
+    }
+}

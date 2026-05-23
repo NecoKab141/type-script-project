@@ -1,0 +1,148 @@
+.header {
+  background-color: #2a2a2a;
+  padding: 15px 0;
+  border-bottom: 2px solid #3a3a3a;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  &__logolink {
+    display: block;
+  }
+
+  &__nav {
+    display: flex;
+  }
+
+  &__list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__item {
+    position: relative;
+  }
+
+  &__link {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background-color: #3a3a3a;
+
+    &:hover {
+      background-color: #33b5e5;
+    }
+  }
+
+  &__dropdown {
+    display: none;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  &__menubtn {
+    background-color: #ff4444;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: none;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  &__menuicon {
+    width: 20px;
+    height: 2px;
+    background-color: white;
+    position: relative;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 2px;
+      background-color: white;
+      left: 0;
+    }
+
+    &::before {
+      top: -6px;
+    }
+
+    &::after {
+      bottom: -6px;
+    }
+  }
+
+  &__user {
+    color: white;
+    margin: 0;
+    font-size: 14px;
+    background-color: #3a3a3a;
+    padding: 8px 15px;
+    border-radius: 20px;
+  }
+
+  &__loginbtn {
+    background-color: #33b5e5;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      opacity: 0.8;
+      transform: scale(1.02);
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  .header {
+    &__menu-btn {
+      display: block;
+    }
+
+    &__nav {
+      display: none;
+    }
+
+    &__wrapper {
+      justify-content: space-between;
+    }
+  }
+}
